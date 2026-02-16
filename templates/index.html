@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF Compressor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="box">
+    <h1>PDF Compressor</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="pdf" required>
+
+        <select name="level">
+            <option value="high">High Compression</option>
+            <option value="medium">Medium Compression</option>
+            <option value="low">Low Compression</option>
+        </select>
+
+        <button type="submit">Compress PDF</button>
+    </form>
+</div>
+</body>
+</html>
